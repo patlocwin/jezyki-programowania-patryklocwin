@@ -12,4 +12,5 @@
 ### Spis laboratoriów
 | Laboratorium | Zadania |
 | :--- | :--- |
-| [Laboratorium 1](lab01/README.md) | [Zad 1](lab01/zadanie1/README.md), [Zad 2](lab01/zadanie2/README.md), [Zad 3](lab01/zadanie3/README.md), [Zad 4](lab01/zadanie4/README.md), [Zad 5](lab01/zadanie5/README.md) |
+| [Laboratorium 1 (kolekcje)](lab01/README.md) | [Zad 1](lab01/zadanie1/README.md), [Zad 2](lab01/zadanie2/README.md), [Zad 3](lab01/zadanie3/README.md), [Zad 4](lab01/zadanie4/README.md), [Zad 5](lab01/zadanie5/README.md) |
+| [Laboratorium 2](lab02/README.md) | [Zad 1](lab02/zadanie1/README.md), [Zad 2](lab02/zadanie2/README.md), [Zad 3](lab02/zadanie3/README.md), [Zad 4](lab02/zadanie4/README.md), [Zad 5](lab02/zadanie5/README.md) |

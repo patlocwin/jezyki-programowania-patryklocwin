@@ -10,24 +10,29 @@ repositories {
     mavenCentral()
 }
 
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
 sourceSets {
     main {
         java {
             srcDirs = ['.']
-            exclude 'build/**', '.gradle/**', 'out/**', '.idea/**'
+            exclude 'build/**', '.gradle/**', 'out/**', '.idea/**', '**/bin/**'
         }
     }
 }
 
 application {
-    mainClass = 'lab01.zadanie1.Main'
+    mainClass = 'lab02.zadanie1.Main'
 }
 
 // Dynamiczne generowanie zadań uruchomieniowych dla każdego zadania:
 // np. ./gradlew run-lab01-zadanie1
-//     ./gradlew run-lab01-zadanie2
+//     ./gradlew run-lab02-zadanie1
 fileTree('.').matching {
-    include 'lab*/zadanie*/Main.java'
+    include 'lab*/**/Main.java'
+    exclude '**/bin/**', 'build/**', 'out/**'
 }.each { file ->
     def relPath = rootDir.toPath().relativize(file.parentFile.toPath()).toString()
     def taskName = "run-" + relPath.replace('/', '-')
@@ -38,5 +43,6 @@ fileTree('.').matching {
         description = "Uruchamia ${mainClassName}"
         classpath = sourceSets.main.runtimeClasspath
         mainClass = mainClassName
+        systemProperty 'file.encoding', 'UTF-8'
     }
 }

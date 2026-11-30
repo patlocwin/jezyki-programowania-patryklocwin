@@ -61,7 +61,7 @@ public class ShoppingListFrame extends JFrame {
         if (item.isEmpty()) {
             JOptionPane.showMessageDialog(
                     this,
-                    "Wpisz nazwę produktu.",
+                    "Podaj nazwę produktu.",
                     "Uwaga",
                     JOptionPane.WARNING_MESSAGE
             );

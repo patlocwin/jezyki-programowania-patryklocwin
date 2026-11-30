@@ -50,7 +50,7 @@ public class ColorChangerFrame extends JFrame {
         if (color == null) {
             JOptionPane.showMessageDialog(
                     this,
-                    "Nieznana nazwa koloru: \"" + input + "\".\nSpróbuj np.: czerwony, zielony, niebieski, żółty, czarny, biały.",
+                    "Nieznany kolor: \"" + input + "\".\nDostępne kolory: czerwony, zielony, niebieski, żółty, czarny, biały, szary, pomarańczowy, różowy, fioletowy, cyjan, magenta.",
                     "Błąd",
                     JOptionPane.ERROR_MESSAGE
             );

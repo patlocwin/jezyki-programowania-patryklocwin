@@ -38,7 +38,7 @@ public class CipherFrame extends JFrame {
         outputField.setEditable(false);
 
         encryptButton.addActionListener(e -> encryptText());
-        inputField.addActionListener(e -> encryptText());
+//        inputField.addActionListener(e -> encryptText());
 
         panel.add(new JLabel("Tekst wejściowy:"));
         panel.add(inputField);

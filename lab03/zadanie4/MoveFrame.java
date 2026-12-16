@@ -15,7 +15,6 @@ public class MoveFrame extends JFrame {
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(700, 500);
 
-        add(new JLabel("Kliknij figurę, aby ją wybrać, i przesuwaj ją strzałkami"), BorderLayout.NORTH);
         add(panel, BorderLayout.CENTER);
 
         panel.setFocusable(true);

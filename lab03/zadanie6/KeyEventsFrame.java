@@ -15,7 +15,7 @@ public class KeyEventsFrame extends JFrame {
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(600, 450);
 
-        add(new JLabel("R/G/B - kolor, Shift - owal, Ctrl - trójkąt (do zwolnienia klawisza)"), BorderLayout.NORTH);
+        add(new JLabel("R/G/B - kolory, Shift - owal, Ctrl - trójkąt"), BorderLayout.NORTH);
         add(panel, BorderLayout.CENTER);
 
         panel.setFocusable(true);

@@ -6,12 +6,10 @@ import javax.swing.JLabel;
 
 public class DrawingFrame extends JFrame {
     public DrawingFrame() {
-        super("Rysowanie i przesuwanie zaznaczenia");
+        super("Rysowanie i przesuwanie");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setSize(700, 500);
 
-        add(new JLabel("LPM - rysowanie, Shift + LPM - zaznaczanie obszaru, przeciągnięcie zaznaczenia - przesuwanie"),
-                BorderLayout.NORTH);
         add(new DrawingPanel(), BorderLayout.CENTER);
 
         setLocationRelativeTo(null);
